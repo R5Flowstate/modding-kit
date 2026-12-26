@@ -1,0 +1,11 @@
+When: "SERVER"
+Scripts:
+[
+	r5flowstate_vampirerounds/sv_vampirerounds.nut
+]
+
+When: "CLIENT"
+Scripts:
+[
+	r5flowstate_vampirerounds/cl_vampirerounds.nut
+]

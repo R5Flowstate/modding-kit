@@ -1,0 +1,10 @@
+{
+  "id": "demo_plugin",
+  "version": "1.0.0",
+  "tier": "wasm",
+  "realm": "both",
+  "api": 1,
+  "caps": [
+    "log"
+  ]
+}

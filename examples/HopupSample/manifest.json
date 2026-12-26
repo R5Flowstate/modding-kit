@@ -1,0 +1,7 @@
+{
+  "name": "HopupSample",
+  "version_number": "1.0.0",
+  "website_url": "https://r5flowstate.org",
+  "description": "[S30] Example mod: a mod weapon with its own hop-up slot and a new hop-up, added with DatatableAppends. Read the README.",
+  "dependencies": []
+}

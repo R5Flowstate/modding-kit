@@ -1,0 +1,17 @@
+When: "SERVER"
+Scripts:
+[
+	cafe_hopupsample/sh_cafe_hopupsample.gnut
+]
+
+When: "CLIENT"
+Scripts:
+[
+	cafe_hopupsample/sh_cafe_hopupsample.gnut
+]
+
+When: "UI"
+Scripts:
+[
+	cafe_hopupsample/sh_cafe_hopupsample.gnut
+]

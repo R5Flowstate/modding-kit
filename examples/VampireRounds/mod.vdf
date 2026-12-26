@@ -1,0 +1,43 @@
+"mod"
+{
+	"author"		"R5Flowstate"
+	"name"			"Vampire Rounds"
+	"id"			"R5Flowstate.VampireRounds"
+	"description"	"Damage you deal heals you. Kills show who got drained."
+	"version"		"1.0.0"
+	"realm"			"both"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"ScriptWraps"
+	{
+		"CodeCallback_DamagePlayerOrNPC"
+		{
+			"Function"	"R5Flowstate_VampireRounds__DamagePlayerOrNPC"
+			"VM"		"SERVER"
+		}
+		"Obituary_Print_PlayerDeath"
+		{
+			"Function"	"R5Flowstate_VampireRounds__PrintPlayerDeath"
+			"VM"		"CLIENT"
+		}
+	}
+
+	"ConVars"
+	{
+		"r5f_vampire_lifesteal"
+		{
+			"flags"		"RELEASE"
+			"helpText"	"Share of the damage a player deals that heals them, health first, then shields."
+			"Values"
+			{
+				"default"	"0.25"
+				"min"		"0"
+				"max"		"1"
+			}
+		}
+	}
+}

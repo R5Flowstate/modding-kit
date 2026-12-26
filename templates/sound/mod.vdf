@@ -1,0 +1,57 @@
+"mod"
+{
+	"author"	"Cafe"
+	"name"	"HitSoundsSample"
+	"id"	"Cafe.HitSoundsSample"
+	"description"	"[S30] Example: replaces the hit, headshot, knockdown and kill sounds"
+	"version"	"1.0.0"
+	"realm"	"client"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"Overrides"
+	{
+		"sounds"
+		{
+			"android_ballistic_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"android_energy_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_heavy_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_heavy_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"android_heavy_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"android_light_arrowimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"android_light_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_light_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"android_light_bulletimpact_unshieldeddmg_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_lstar_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_shotgun_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"android_shotgun_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"android_vantage_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"android_vantage_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_arrowimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_arrowimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_arrowimpact_shatter_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_arrowimpact_shatter_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_ballistic_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_bulletimpact_downedshot_1p_vs_3p"	"cafe_hitsoundssample__knock"
+			"flesh_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_bulletimpact_unshieldeddmg_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_heavy_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_heavy_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_heavy_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_light_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_lstar_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_shotgun_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_shotgun_bulletimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_throwingknifeimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+			"flesh_throwingknifeimpact_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_throwingknifeimpact_shatter_killshot_1p_vs_3p"	"cafe_hitsoundssample__kill"
+			"flesh_vantage_bulletimpact_1p_vs_3p"	"cafe_hitsoundssample__hit"
+			"flesh_vantage_bulletimpact_headshot_1p_vs_3p"	"cafe_hitsoundssample__headshot"
+		}
+	}
+}

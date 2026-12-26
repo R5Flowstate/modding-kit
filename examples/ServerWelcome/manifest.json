@@ -1,0 +1,7 @@
+{
+  "name": "ServerWelcome",
+  "version_number": "1.0.0",
+  "website_url": "https://r5flowstate.org/host",
+  "description": "[S30] Server-side: greets every player once per match with a message you set. Players do not need to install it.",
+  "dependencies": []
+}

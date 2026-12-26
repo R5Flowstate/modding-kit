@@ -1,0 +1,34 @@
+#if SERVER
+global function CodeCallback_Cafe_HopupSample_ModInit
+#endif
+#if CLIENT
+global function ClientCodeCallback_Cafe_HopupSample_ModInit
+#endif
+#if UI
+global function UICodeCallback_Cafe_HopupSample_ModInit
+#endif
+
+const string HOPUP_SAMPLE_GUN = "cafe_hopupsample__r97"
+
+#if SERVER
+void function CodeCallback_Cafe_HopupSample_ModInit()
+{
+	PrecacheWeapon( HOPUP_SAMPLE_GUN )
+	ModWeapon_Register( HOPUP_SAMPLE_GUN, "R-99 Hot Mag", "mp_weapon_r97" )
+}
+#endif
+
+#if CLIENT
+void function ClientCodeCallback_Cafe_HopupSample_ModInit()
+{
+	PrecacheWeapon( HOPUP_SAMPLE_GUN )
+	ModWeapon_Register( HOPUP_SAMPLE_GUN, "R-99 Hot Mag", "mp_weapon_r97" )
+}
+#endif
+
+#if UI
+void function UICodeCallback_Cafe_HopupSample_ModInit()
+{
+	ModWeapon_Register( HOPUP_SAMPLE_GUN, "R-99 Hot Mag", "mp_weapon_r97" )
+}
+#endif

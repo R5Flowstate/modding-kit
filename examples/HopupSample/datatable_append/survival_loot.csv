@@ -1,0 +1,3 @@
+"ref","type","supportedAttachments","lootTags","tier","icon","pickupModel","skinOverride","attachSound","pickupSound_1p","pickupSound_3p","pickupString","desc","countPerDrop","inventorySlotCount","scrapValue"
+"cafe_hopupsample__r97","main_weapon","sight mag barrel grip hopup","smg",1,"","",0,"","survival_loot_pickup_weapon_r97","survival_loot_pickup_3p_weapon_r97","","",1,1,20
+"cafe_hopupsample__hotmag","attachment","","FakeHopup",3,"rui/pilot_loadout/mods/hopup_skullpiercer","mdl/weapons_r5/loot/_master/w_loot_wep_mods_chip.rmdl",3,"survival_loot_attach_stabilizer","survival_loot_pickup_attachments","survival_loot_pickup_3p_attachments","Hot Mag","Faster reloads and a bigger magazine.",1,1,10

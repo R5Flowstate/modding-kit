@@ -1,0 +1,5 @@
+When: "SERVER"
+Scripts:
+[
+	r5flowstate_flowstatesample/sv_flowstatesample.nut
+]

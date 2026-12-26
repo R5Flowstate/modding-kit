@@ -1,0 +1,21 @@
+"mod"
+{
+	"author"		"R5F"
+	"name"			"Hop-up Sample"
+	"id"			"Cafe.HopupSample"
+	"description"	"Sample for mod weapons and mod attachments: an R-99 copy with a hop-up slot and a new Hot Mag hop-up, added with DatatableAppends."
+	"version"		"1.0.0"
+	"realm"			"both"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"DatatableAppends"
+	{
+		"survival_loot"				"1"
+		"survival_weapon_mods"		"1"
+		"weapon_attachment_matrix"	"1"
+	}
+}

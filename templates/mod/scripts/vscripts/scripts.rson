@@ -1,0 +1,5 @@
+When: "SERVER"
+Scripts:
+[
+	demo_template/server/main.nut
+]

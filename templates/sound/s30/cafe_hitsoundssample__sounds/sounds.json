@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "bank": "sounds",
+  "sounds": {
+    "hit": {
+      "files": ["hit_1.wav", "hit_2.wav", "hit_3.wav"],
+      "like": "flesh_bulletimpact_1p_vs_3p",
+      "replaces": ["flesh_*bulletimpact_1p_vs_3p", "flesh_bulletimpact_unshieldeddmg_1p_vs_3p",
+                   "android_*bulletimpact_1p_vs_3p", "android_light_bulletimpact_unshieldeddmg_1p_vs_3p"]
+    },
+    "headshot": {
+      "files": ["headshot_1.wav", "headshot_2.wav"],
+      "like": "flesh_light_bulletimpact_headshot_1p_vs_3p",
+      "replaces": ["flesh_*headshot_1p_vs_3p", "android_*headshot_1p_vs_3p"]
+    },
+    "knock": {
+      "files": ["knock.wav"],
+      "like": "flesh_bulletimpact_downedshot_1p_vs_3p",
+      "replaces": ["flesh_bulletimpact_downedshot_1p_vs_3p"]
+    },
+    "kill": {
+      "files": ["kill.wav"],
+      "like": "flesh_bulletimpact_killshot_1p_vs_3p",
+      "replaces": ["flesh_*killshot_1p_vs_3p", "android_*killshot_1p_vs_3p"]
+    }
+  }
+}

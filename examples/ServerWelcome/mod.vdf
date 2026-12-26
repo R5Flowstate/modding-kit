@@ -1,0 +1,38 @@
+"mod"
+{
+	"author"		"R5Flowstate"
+	"name"			"Server Welcome"
+	"id"			"R5Flowstate.ServerWelcome"
+	"description"	"Greets every player once per match with a message the server operator sets."
+	"version"		"1.0.0"
+	"realm"			"server"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"ConVars"
+	{
+		"r5f_welcome_text"
+		{
+			"flags"		"RELEASE"
+			"helpText"	"Message shown to each player on their first spawn of the match. Empty disables it."
+			"Values"
+			{
+				"default"	"Welcome to the server. Have fun!"
+			}
+		}
+		"r5f_welcome_seconds"
+		{
+			"flags"		"RELEASE"
+			"helpText"	"How long the welcome message stays on screen."
+			"Values"
+			{
+				"default"	"8"
+				"min"		"1"
+				"max"		"30"
+			}
+		}
+	}
+}

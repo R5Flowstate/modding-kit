@@ -1,0 +1,7 @@
+{
+  "name": "HitSoundsSample",
+  "version_number": "1.0.0",
+  "website_url": "",
+  "description": "[S30] Example: replaces the hit, headshot, knockdown and kill sounds",
+  "dependencies": []
+}

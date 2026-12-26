@@ -1,0 +1,7 @@
+{
+  "name": "VampireRounds",
+  "version_number": "1.0.0",
+  "website_url": "https://r5flowstate.org/host",
+  "description": "[S30] Damage you deal heals you, health first, then shields. The kill feed marks drained players. Server and players both install it.",
+  "dependencies": []
+}

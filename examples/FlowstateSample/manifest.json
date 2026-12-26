@@ -1,0 +1,7 @@
+{
+  "name": "FlowstateSample",
+  "version_number": "1.0.0",
+  "website_url": "https://r5flowstate.org/tools/mod-guide/",
+  "description": "[S30] Small server sample: join poll, !stats and declared settings using the public Flowstate API.",
+  "dependencies": []
+}

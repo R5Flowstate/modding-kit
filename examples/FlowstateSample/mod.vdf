@@ -1,0 +1,71 @@
+"mod"
+{
+	"author"		"R5Flowstate"
+	"name"			"FlowstateSample"
+	"id"			"R5Flowstate.FlowstateSample"
+	"description"	"[S30] Small server sample: join poll, !stats and declared settings using the public Flowstate API."
+	"version"		"1.0.0"
+	"realm"			"server"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"ConVars"
+	{
+		"fs_sample_join_poll"
+		{
+			"flags"		"ARCHIVE RELEASE"
+			"helpText"	"Ask a player a quick poll on their first spawn."
+			"Values"
+			{
+				"default"	"1"
+				"min"		"0"
+				"max"		"1"
+			}
+			"Setting"
+			{
+				"label"		"Join poll"
+				"category"	"Sample"
+				"type"		"toggle"
+				"order"		"10"
+			}
+		}
+		"fs_sample_poll_question"
+		{
+			"flags"		"ARCHIVE RELEASE"
+			"helpText"	"Question shown in the join poll."
+			"Values"
+			{
+				"default"	"Ready to play?"
+			}
+			"Setting"
+			{
+				"label"		"Poll question"
+				"category"	"Sample"
+				"type"		"text"
+				"order"		"20"
+			}
+		}
+		"fs_sample_poll_seconds"
+		{
+			"flags"		"ARCHIVE RELEASE"
+			"helpText"	"How long the join poll stays open."
+			"Values"
+			{
+				"default"	"15"
+				"min"		"5"
+				"max"		"30"
+			}
+			"Setting"
+			{
+				"label"		"Poll seconds"
+				"category"	"Sample"
+				"type"		"slider"
+				"step"		"1"
+				"order"		"30"
+			}
+		}
+	}
+}

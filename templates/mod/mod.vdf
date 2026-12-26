@@ -1,0 +1,40 @@
+"mod"
+{
+	"author"		"Demo"
+	"name"			"Template"
+	"id"			"Demo.Template"
+	"description"	"[S30] Template mod"
+	"version"		"0.1.0"
+	"realm"			"both"
+
+	"GameBuilds"
+	{
+		"s30"	"1"
+	}
+
+	"Constants"
+	{
+		"HAS_SELF"	"Demo.Template"
+	}
+
+	"ConVars"
+	{
+		"demo_template_enabled"
+		{
+			"flags"		"ARCHIVE RELEASE"
+			"helpText"	"Example toggle setting for the template mod."
+			"Values"
+			{
+				"default"	"1"
+				"min"		"0"
+				"max"		"1"
+			}
+			"Setting"
+			{
+				"label"		"Enabled"
+				"category"	"Template"
+				"type"		"toggle"
+			}
+		}
+	}
+}
